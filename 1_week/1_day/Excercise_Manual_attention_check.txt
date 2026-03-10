@@ -1,0 +1,13 @@
+Day 1 Exercise: The "Manual" Attention Check
+
+Task: Imagine the sentence: "The server in the Mumbai data center crashed."
+
+If the Query (Q) is the word "Crashed," which Keys (K) in that sentence should have the highest "Attention Score"?
+
+Why is "Mumbai" less important to the word "Crashed" than the word "Server"?
+
+Architect's Challenge: Explain why a 128k context window is harder for a GPU to handle than an 8k context window, specifically looking at the QK 
+T
+  part of the formula. (Hint: It’s O(n 
+2
+ ) complexity).
